@@ -23,7 +23,7 @@ Run a quick completion request:
     from openai import OpenAI
 
     client = OpenAI(
-        base_url="https://mandyxai.com",
+        base_url="https://mandyxai.com/api/v1",
         api_key=os.environ["MANDYXAI_API_KEY"],
     )
 
